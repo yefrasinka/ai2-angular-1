@@ -1,0 +1,9 @@
+<input [(ngModel)]="text" />
+<button (click)="add()">Dodaj</button>
+
+<ul>
+  <li *ngFor="let item of items; let i = index">
+    {{ item }}
+    <a href="#" (click)="remove(i); $event.preventDefault()">usuń</a>
+  </li>
+</ul>

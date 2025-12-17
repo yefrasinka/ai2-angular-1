@@ -1,0 +1,9 @@
+<button (click)="generate()">Losuj</button>
+
+<p *ngIf="value !== null">
+  Wylosowano: {{ value }}
+</p>
+
+<p [style.color]="color">
+  {{ info }}
+</p>
